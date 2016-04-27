@@ -1,5 +1,5 @@
 First-step:
-  To get the worksapce,you should run 
+  To get the workspace,you should run 
   ```
    git clone git@github.com:EflyStudio/Blog.git
   ```
